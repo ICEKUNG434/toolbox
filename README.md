@@ -1,2 +1,15 @@
-# toolbox
-All-in-one utility web app for document conversion and MP3 tools.
+# ToolBox
+
+เว็บรวมเครื่องมืออำนวยความสะดวก (หน้าแรกเลือกเมนู): แปลงเอกสาร, จัดการ/ดาวน์โหลด MP3 และบีบอัดรูปภาพ
+
+## โครงสร้างหลัก
+- `/` — หน้าแรกเลือกเมนู (Menu Hub)
+- `/tools/docs` — แปลงเอกสาร
+- `/tools/mp3` — จัดการ/ดาวน์โหลด MP3
+- `/tools/image` — บีบอัดและแปลงรูปภาพ
+- `/about` — วิธีใช้และข้อตกลง
+
+## วิธีรัน
+```bash
+npm install
+npm run dev
