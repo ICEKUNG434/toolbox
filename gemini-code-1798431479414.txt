@@ -1,0 +1,29 @@
+toolbox/
+├── public/                      # รูปภาพ, โลโก้, ไอคอน (เช่น favicon.ico)
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx           # โครงสร้างหลักของเว็บ (font, metadata ชื่อ ToolBox)
+│   │   ├── globals.css          # CSS หลัก + Tailwind
+│   │   ├── page.tsx             # หน้าแรกเลือกเมนู (Menu Hub) ✅ (โค้ดที่ได้ไปแล้ว)
+│   │   ├── about/
+│   │   │   └── page.tsx         # หน้าวิธีใช้ / ข้อตกลง / นโยบายไม่เก็บไฟล์
+│   │   └── tools/
+│   │       ├── docs/
+│   │       │   └── page.tsx     # หน้าแปลงเอกสาร (PDF ↔ รูปภาพ, รวม/แยก PDF)
+│   │       ├── mp3/
+│   │       │   └── page.tsx     # หน้าจัดการ / ดาวน์โหลด MP3
+│   │       └── image/
+│   │           └── page.tsx     # หน้าบีบอัดและแปลงรูปภาพ
+│   ├── components/              # คอมโพเนนต์ที่ใช้ซ้ำหลายหน้า
+│   │   ├── Navbar.tsx           # แถบเมนูด้านบน (โลโก้ ToolBox, ลิงก์ GitHub)
+│   │   ├── Footer.tsx           # แถบด้านล่าง
+│   │   └── FileDropzone.tsx     # กล่องลากวางไฟล์ที่ใช้ร่วมกันได้ทุกเครื่องมือ
+│   └── lib/                     # ฟังก์ชันช่วยประมวลผลไฟล์
+│       ├── docs-utils.ts        # โค้ดแปลง/รวม PDF
+│       └── mp3-utils.ts         # โค้ดจัดการไฟล์เสียง / เชื่อม API
+├── .env.example                 # ตัวอย่างตัวแปรแวดล้อม (ไม่มีค่าจริง)
+├── .gitignore                   # กัน node_modules, .env, ไฟล์ชั่วคราว ไม่ให้ขึ้น GitHub
+├── next.config.ts               # ตั้งค่า Next.js
+├── package.json                 # รายการไลบรารี
+├── tsconfig.json                # ตั้งค่า TypeScript
+└── README.md                    # หน้าแนะนำโปรเจกต์บน GitHub
